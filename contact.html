@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact-Gadgets</title>
+    <link rel="stylesheet" href="contact.css" />
+
+    <style>
+      .animate-on-scroll {
+        opacity: 0;
+        transform: translateY(50px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+      }
+
+      .animate-on-scroll.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="both animate-on-scroll">
+      <div class="top-nav">
+        <div class="x"><img src="/images/li.svg" alt="" /></div>
+
+        <ul>
+          <a href="index.html">Home</a>
+          <a href="product.html">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="blog.html">Biog</a>
+          <a href="contact.html">Contact Us</a>
+        </ul>
+
+        <div class="right">
+          <img
+            src="/images/person_24dp_999999_FILL0_wght400_GRAD0_opsz24.png"
+            alt=""
+          />
+          <img
+            src="/images/shopping_bag_24dp_999999_FILL0_wght400_GRAD0_opsz24.png"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="c animate-on-scroll">
+        <a href="index.html">HOME </a>
+        <a href="contact.html">/ CONTACT US</a>
+        <h1>Contact Us</h1>
+      </div>
+    </div>
+
+    <div class="details animate-on-scroll">
+      <div class="phone">
+        <button class="button">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="32"
+            viewBox="0 0 32 32"
+            height="32"
+            fill="none"
+            class="svg-icon"
+          >
+            <path
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke="#fff"
+              fill-rule="evenodd"
+              d="m24.8868 19.1288c-1.0274-.1308-2.036-.3815-3.0052-.7467-.7878-.29-1.6724-.1034-2.276.48-.797.8075-2.0493.9936-2.9664.3258-1.4484-1.055-2.7233-2.3295-3.7783-3.7776-.6681-.9168-.4819-2.1691.3255-2.9659.5728-.6019.7584-1.4748.4802-2.2577-.3987-.98875-.6792-2.02109-.8358-3.07557-.2043-1.03534-1.1138-1.7807-2.1694-1.77778h-3.18289c-.60654-.00074-1.18614.25037-1.60035.69334-.40152.44503-.59539 1.03943-.53345 1.63555.344 3.31056 1.47164 6.49166 3.28961 9.27986 1.64878 2.5904 3.84608 4.7872 6.43688 6.4356 2.7927 1.797 5.9636 2.9227 9.2644 3.289h.1778c.5409.0036 1.0626-.2 1.4581-.569.444-.406.6957-.9806.6935-1.5822v-3.1821c.0429-1.0763-.7171-2.0185-1.7782-2.2046z"
+              clip-rule="evenodd"
+            ></path>
+          </svg>
+        </button>
+        <h2>Phone Number</h2>
+        <p>(+233) 24-819-1726</p>
+      </div>
+      <div class="phone2 animate-on-scroll">
+        <img
+          src="/images/mail_24dp_0000F5_FILL1_wght400_GRAD0_opsz24.png"
+          alt=""
+        />
+        <h2>Email</h2>
+        <p>zenithzone18@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="them animate-on-scroll">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d151068.84141046795!2d-0.29392840478157933!3d5.743495688772096!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e6!4m5!1s0xfdf8558709b3c19%3A0x5bba58ad9e235059!2sLabadi%20Beach!3m2!1d5.5622039999999995!2d-0.1385295!4m5!1s0xfdf8558709b3c19%3A0x5bba58ad9e235059!2sLabadi%20Beach%2C%20Accra!3m2!1d5.5622039999999995!2d-0.1385295!5e0!3m2!1sen!2sgh!4v1758121553469!5m2!1sen!2sgh"
+        width="600"
+        height="650"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+
+      <div class="send animate-on-scroll">
+        <h1>Send us a message</h1>
+        <p>
+          Massa tincidunt nunc pulvinar sapien et ligula ullamcorper. Id eu nisl
+          nunc mi ipsum <br />
+          faucibus vitae aliquet. Magna sit amet purus gravida quis blandit
+          turpis cursus in.
+        </p>
+
+        <form action="#">
+          <input class="fir" type="text" placeholder="First Name*" required />
+          <input class="fir" type="text" placeholder="Last Name*" required />
+          <input class="fir" type="email" placeholder="Your Email*" required />
+          <input
+            class="fir"
+            type="tel"
+            placeholder="Your Phone Number*"
+            required
+          />
+          <input class="sub" type="text" placeholder="Subject*" required />
+          <input class="su" type="text" placeholder="Message*" required />
+          <button>Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <form action class="animate-on-scroll">
+      <footer>
+        <h1>Don't Miss Our News</h1>
+        <input type="email" placeholder="Your Email Adress *" required />
+        <button>SUBSRIBE</button>
+      </footer>
+    </form>
+
+    <footer class="animate-on-scroll">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h2>Gadgets</h2>
+          <p>
+            Cras gravida bibendum dolor eu varius morbi fermentum velit eget
+            vehicula lorem sodales donec quis volutpat orci.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>USEFUL LINKS</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="#">Login</a></li>
+            <li><a href="#">Sign Up</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>CUSTOM AREA</h3>
+          <ul>
+            <li><a href="#">My Account</a></li>
+            <li><a href="#">Tracking List</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Orders</a></li>
+            <li><a href="#">My Cart</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>MORE INFORMATION</h3>
+          <p>
+            Aliquam faucibus, odio nec commodo aliquam, neque felis placerat
+            dui, a porta ante lectus
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright © 2025 – WordPress Theme by CreativeThemes</p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const items = document.querySelectorAll(".animate-on-scroll");
+
+        const observer = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          {
+            threshold: 0.1,
+          }
+        );
+
+        items.forEach((item) => observer.observe(item));
+      });
+    </script>
+  </body>
+</html>

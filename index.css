@@ -1,0 +1,940 @@
+* {
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.both {
+  background-color: rgb(0, 0, 0);
+  padding-left: 8pc;
+  padding-top: 3pc;
+  padding-right: 8pc;
+  height: 54pc;
+  overflow: hidden;
+}
+
+a {
+  color: rgb(116, 117, 120);
+  text-decoration: none;
+  transition: 0.2s;
+  margin-left: 40px;
+  font-weight: bolder;
+}
+
+a:hover {
+  color: white;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.right {
+  display: flex;
+}
+
+.top-nav .x {
+  width: 9pc;
+}
+
+.container {
+  display: flex;
+}
+
+.right img {
+  margin-right: 2pc;
+  width: 20px;
+  height: 20px;
+}
+
+.right img:hover {
+  color: aqua;
+}
+
+.left {
+  width: 30pc;
+  height: 20pc;
+  margin-top: 13pc;
+  color: rgb(170, 170, 170);
+  font-weight: bolder;
+}
+
+.left p {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.left h1 {
+  font-size: 63px;
+  color: white;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.left button {
+  padding: 20px;
+  color: black;
+  background-color: white;
+  border-radius: 8px;
+  width: 140px;
+  transition: 0.2s;
+  margin-top: 2.6pc;
+  font-weight: bold;
+  border: n;
+}
+
+.left button:hover {
+  background-color: blue;
+  color: white;
+  outline: none;
+  padding: 23px;
+  border: none;
+}
+
+.phone {
+  overflow: hidden;
+}
+
+.phone img {
+  margin-left: 10pc;
+  margin-top: -10pc;
+  width: 50pc;
+}
+
+.line {
+  position: absolute;
+  width: 80pc;
+  height: 6.9pc;
+  margin-top: 36pc;
+  border-radius: 15px;
+  background-color: #0000008d;
+  color: white;
+  display: flex;
+}
+
+.line,
+.free,
+.secure,
+.support {
+  margin-bottom: 10pc;
+}
+
+.line .free {
+  width: 18pc;
+  height: 10pc;
+  margin-left: 3pc;
+  align-items: center;
+  display: flex;
+}
+
+.line .support {
+  width: 18pc;
+  height: 10pc;
+  align-items: center;
+  display: flex;
+  margin-left: 2pc;
+}
+
+.line .secure {
+  width: 18pc;
+  height: 10pc;
+  align-items: center;
+  display: flex;
+  margin-left: 2pc;
+}
+
+.free img {
+  width: 3pc;
+  height: 3pc;
+  margin-top: 0px;
+}
+
+.free .d {
+  margin-left: 20px;
+}
+
+.d p {
+  color: #64676b;
+}
+
+.support img {
+  width: pc;
+  height: 3pc;
+  margin-top: 0px;
+}
+
+.support .d {
+  margin-left: 20px;
+}
+
+.secure img {
+  width: pc;
+  height: 3pc;
+  margin-top: 0px;
+}
+
+.secure .d {
+  margin-left: 20px;
+}
+
+.line h2 {
+  font-size: 17px;
+}
+
+.line p {
+  font-size: 14px;
+}
+
+.sales {
+  width: 95pc;
+  height: 50pc;
+  margin-right: 8pc;
+  margin-right: 8pc;
+}
+
+.laptop {
+  width: 40pc;
+  height: 37pc;
+  box-shadow: 1px 1px 1px 1px rgb(206, 206, 206);
+  border-radius: 20px;
+  margin-left: 4pc;
+  transition: 0.2s;
+  margin-top: 9pc;
+  border: none;
+}
+
+.laptop:hover {
+  background-color: orange;
+  color: white;
+}
+
+.drone {
+  width: 40pc;
+  height: 16pc;
+  background-color: white;
+  box-shadow: 1px 1px 1px 1px rgb(206, 206, 206);
+  border-radius: 30px;
+  margin-top: -38pc;
+  border: none;
+  margin-left: 48pc;
+  transition: 0.2s;
+}
+
+.drone:hover {
+  background-color: rgb(36, 49, 138);
+  color: white;
+}
+
+.k {
+  display: flex;
+}
+
+.smart {
+  width: 18pc;
+  height: 20pc;
+  background-color: white;
+  box-shadow: 1px 1px 1px 1px rgb(206, 206, 206);
+  margin-top: 3pc;
+  border-radius: 20px;
+  border: none;
+  margin-left: 50pc;
+  margin-right: 3pc;
+  transition: 0.2s;
+  display: block;
+  overflow: hidden;
+}
+
+.smart:hover {
+  background-color: rgb(7, 81, 7);
+  color: white;
+}
+
+.drone h4 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.drone p {
+  padding-top: 1pc;
+  color: #64676b;
+}
+
+.a {
+  padding-top: 4pc;
+  margin-left: 4pc;
+}
+
+.drone img {
+  width: 450px;
+  height: 400px;
+  margin-left: 10pc;
+  margin-top: -9pc;
+}
+
+.laptop h4 {
+  font-size: 20px;
+  font-weight: bold;
+  padding-top: 3pc;
+  padding-left: 2pc;
+}
+
+.laptop p {
+  padding-top: 1pc;
+  color: #64676b;
+  padding-left: 2pc;
+}
+
+.laptop img {
+  width: 490px;
+  margin-top: 3pc;
+  margin-left: 4pc;
+}
+
+.smart h4 {
+  padding-top: 3pc;
+  padding-left: 3pc;
+  font-size: 20px;
+}
+
+.smart p {
+  padding-top: 1pc;
+  color: #64676b;
+  padding-left: 3pc;
+}
+
+.smart img {
+  width: 20pc;
+}
+
+.smart2 {
+  width: 18pc;
+  height: 20pc;
+  background-color: white;
+  box-shadow: 1px 1px 1px 1px rgb(206, 206, 206);
+  border-radius: 20px;
+  border: none;
+  margin-left: 70pc;
+  margin-right: 3pc;
+  transition: 0.2s;
+  display: block;
+  overflow: hidden;
+  margin-top: -20pc;
+}
+
+.smart2:hover {
+  background-color: rgb(0, 0, 0);
+  color: white;
+}
+
+.smart2 h4 {
+  padding-top: 3pc;
+  padding-left: 3pc;
+  font-size: 20px;
+}
+
+.smart2 p {
+  padding-top: 1pc;
+  color: #64676b;
+  padding-left: 3pc;
+}
+
+.smart2 img {
+  width: 20pc;
+  margin-left: 90px;
+}
+
+.card {
+  width: 20pc;
+  height: 11pc;
+  background-color: rgb(244, 244, 244);
+  margin-left: 6pc;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: 0.2s;
+}
+
+.card:hover {
+  background-color: rgb(54, 54, 199);
+  color: white;
+}
+
+.card h3 {
+  font-weight: bolder;
+  padding-top: 2pc;
+  padding-left: 2pc;
+}
+
+hr {
+  width: 20px;
+  margin-left: 2pc;
+  margin-top: 1.5pc;
+}
+
+.card p {
+  padding-left: 2pc;
+  padding-top: 2pc;
+  color: #64676b;
+}
+
+.m {
+  display: flex;
+}
+
+.card2 {
+  width: 20pc;
+  height: 11pc;
+  background-color: rgb(244, 244, 244);
+  margin-left: 6pc;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card2:hover {
+  background-color: rgb(54, 54, 199);
+  color: white;
+}
+
+.card2 h3 {
+  font-weight: bolder;
+  padding-top: 2pc;
+  padding-left: 2pc;
+}
+
+hr {
+  width: 20px;
+  margin-left: 2pc;
+  margin-top: 1.5pc;
+}
+
+.card2 p {
+  padding-left: 2pc;
+  padding-top: 2pc;
+  color: #64676b;
+}
+
+.card3 {
+  width: 20pc;
+  height: 11pc;
+  background-color: rgb(244, 244, 244);
+  margin-left: 6pc;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.card3:hover {
+  background-color: rgb(54, 54, 199);
+  color: white;
+}
+
+.card3 h3 {
+  font-weight: bolder;
+  padding-top: 2pc;
+  padding-left: 2pc;
+}
+
+hr {
+  width: 20px;
+  margin-left: 2pc;
+  margin-top: 1.5pc;
+}
+
+.card3 p {
+  padding-left: 2pc;
+  padding-top: 2pc;
+  color: #64676b;
+}
+
+.card4 {
+  width: 20pc;
+  height: 11pc;
+  background-color: rgb(244, 244, 244);
+  margin-right: 7.8pc;
+  border-radius: 10px;
+  margin-left: 4pc;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.card4:hover {
+  background-color: rgb(54, 54, 199);
+  color: white;
+}
+
+.card4 h3 {
+  font-weight: bolder;
+  padding-top: 2pc;
+  padding-left: 2pc;
+}
+
+hr {
+  width: 20px;
+  margin-left: 2pc;
+  margin-top: 1.5pc;
+}
+
+.card4 p {
+  padding-left: 2pc;
+  padding-top: 2pc;
+  color: #64676b;
+  gap: 30px;
+}
+
+.oculus {
+  width: 82pc;
+  height: 27pc;
+  background: linear-gradient(rgb(35, 47, 132), black);
+  margin-top: 8pc;
+  margin-left: 6pc;
+  border-radius: 12px;
+  color: white;
+  transition: 9s;
+  margin-bottom: 9pc;
+}
+
+.oculus:hover {
+  background: linear-gradient(black, rgb(35, 47, 132));
+}
+
+.oculus h1 {
+  font-size: 70px;
+  padding-top: 4pc;
+  padding-left: 6pc;
+  font-weight: bolder;
+}
+
+.oculus p {
+  padding-left: 6pc;
+  padding-top: 2pc;
+}
+
+.oculus button {
+  background-color: white;
+  color: black;
+  padding: 20px;
+  margin-left: 6pc;
+  margin-top: 2.8pc;
+  border-radius: 8px;
+  width: 140px;
+  font-weight: bolder;
+  border: none;
+  transition: 0.1s;
+}
+
+.oculus button:hover {
+  border: none;
+  background-color: black;
+  color: white;
+}
+
+.oculus img {
+  width: 450px;
+  margin-left: 45pc;
+  margin-top: -16pc;
+}
+
+.details {
+  margin-left: 6pc;
+  display: flex;
+  justify-content: space-between;
+}
+
+.featured p {
+  margin-top: 18px;
+}
+
+.details button {
+  margin-right: 10pc;
+  height: 50px;
+  width: 100px;
+  border: none;
+  font-weight: bolder;
+  transition: 0.2;
+  border-radius: 10px;
+}
+
+.details button:hover {
+  color: white;
+  background-color: blue;
+}
+
+.page {
+  width: 25pc;
+  height: 30pc;
+  margin-left: 6pc;
+  margin-top: 3pc;
+  border-radius: 12px;
+  margin-right: -2pc;
+}
+
+.page img {
+  width: 25pc;
+  height: 19pc;
+  margin-bottom: 1pc;
+  transition: 0.2s;
+}
+
+.page p {
+  margin-top: 1pc;
+  font-size: 14px;
+  color: #64676b;
+}
+
+.page button {
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bolder;
+  margin-top: 17px;
+  transition: 0.2s;
+}
+
+.page button:hover {
+  background-color: blue;
+  color: white;
+}
+
+.page img:hover {
+  width: 26pc;
+  height: 20pc;
+}
+
+.l {
+  display: flex;
+}
+
+.ipad {
+  width: 94.9.2pc;
+  height: 54pc;
+  background-color: rgb(17, 17, 17);
+  margin-top: 5pc;
+  margin-bottom: 10pc;
+}
+
+.ipad img {
+  margin-left: 7.3pc;
+  margin-top: 6pc;
+}
+
+.chip {
+  width: 20pc;
+  color: white;
+  height: 9pc;
+  margin-top: -24pc;
+  border-radius: 13px;
+  position: absolute;
+  margin-left: 25pc;
+  background-color: rgba(59, 57, 57, 0.3);
+  backdrop-filter: blur(8px);
+  z-index: 999;
+}
+
+.chip h4 {
+  font-weight: bolder;
+  padding-bottom: 1pc;
+}
+
+.w {
+  margin-left: 2pc;
+  margin-top: 2pc;
+}
+
+.pro {
+  margin-left: 65pc;
+  width: 23pc;
+  height: 25pc;
+  margin-top: -33pc;
+  color: white;
+}
+
+.pro p {
+  margin-bottom: 2pc;
+  line-height: 24px;
+}
+
+.pro h1 {
+  font-size: 70px;
+  margin-bottom: 2.6pc;
+}
+
+.pro button {
+  width: 130px;
+  border-radius: 10px;
+  height: 58px;
+  font-weight: bolder;
+}
+
+span {
+  color: #64676b;
+  font-weight: bolder;
+  font-size: 20px;
+}
+
+.latest {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 6pc;
+  margin-right: 6pc;
+  margin-bottom: 2pc;
+}
+
+.latest button {
+  width: 120px;
+  height: 56px;
+  border: none;
+  font-weight: bolder;
+  border-radius: 9px;
+  transition: 0.2s;
+}
+
+.latest button:hover {
+  color: white;
+  background-color: blue;
+}
+
+.latest h3 {
+  margin-bottom: 1pc;
+  font-weight: bolder;
+  font-size: 30px;
+}
+
+.vision {
+  width: 26pc;
+  height: 37pc;
+  margin-left: 6pc;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 2pc;
+  box-shadow: 5px 5px 5px 5px rgb(246, 246, 246);
+}
+
+.vision img {
+  width: 26pc;
+  height: 20pc;
+  transition: 0.3s;
+}
+
+.i {
+  margin-left: 2pc;
+  margin-top: 2pc;
+}
+
+.vision .se {
+  font-size: 12px;
+  color: #64676b;
+  margin-bottom: 2pc;
+}
+
+.vision .se:hover {
+  color: blue;
+}
+
+.vision h3 {
+  margin-bottom: 1pc;
+  font-weight: bolder;
+}
+
+.vision h3:hover {
+  color: blue;
+}
+
+.amet {
+  font-size: 16px;
+  color: #64676b;
+  margin-bottom: 2pc;
+}
+
+.vision button {
+  width: 110px;
+  height: 44px;
+  border: none;
+  font-weight: bolder;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.vision button:hover {
+  color: white;
+  background-color: blue;
+}
+
+.vision img:hover {
+  width: 27pc;
+  height: 21pc;
+}
+
+.u {
+  display: flex;
+}
+
+.vision2 {
+  width: 26pc;
+  height: 37pc;
+  margin-left: 6pc;
+  margin-right: 6pc;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 9pc;
+  box-shadow: 5px 5px 5px 5px rgb(241, 240, 240);
+}
+
+.vision2 img {
+  width: 26pc;
+  height: 20pc;
+  transition: 0.3s;
+}
+
+.vision2 .se {
+  font-size: 12px;
+  color: #64676b;
+  margin-bottom: 2pc;
+}
+
+.vision2 .se:hover {
+  color: blue;
+}
+
+.vision2 h3 {
+  margin-bottom: 1pc;
+  font-weight: bolder;
+}
+
+.vision2 h3:hover {
+  color: blue;
+}
+
+.vision2 button {
+  width: 110px;
+  height: 44px;
+  border: none;
+  font-weight: bolder;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.vision2 button:hover {
+  color: white;
+  background-color: blue;
+}
+
+.vision2 img:hover {
+  width: 27pc;
+  height: 21pc;
+}
+
+footer {
+  width: 92.5.1pc;
+  height: 24pc;
+  background-color: #151515;
+  text-align: center;
+}
+
+footer h1 {
+  color: white;
+  font-weight: bolder;
+  padding-top: 7pc;
+  font-size: 38px;
+}
+
+input {
+  width: 440px;
+  margin-top: 3pc;
+  border-radius: 9px;
+  height: 60px;
+  outline: none;
+  font-size: 14px;
+  color: white;
+  border: none;
+  padding-left: 2pc;
+  background-color: rgb(0, 0, 0);
+}
+
+input::placeholder {
+  font-size: 15px;
+  padding-left: 1pc;
+  font-weight: bolder;
+}
+
+footer button {
+  width: 140px;
+  height: 55px;
+  border: none;
+  background-color: blue;
+  color: white;
+  border-radius: 9px;
+  transition: 0.2s;
+  margin-left: 1pc;
+}
+
+footer button:hover {
+  opacity: 0.8;
+}
+
+footer p {
+  color: white;
+  margin-top: 6pc;
+}
+
+footer p:hover {
+  color: blue;
+}
+
+footer {
+  background-color: #000000;
+  color: #fff;
+  padding: 40px 20px;
+  font-family: sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 200px;
+  margin: 20px;
+}
+
+.footer-section h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.footer-section h3 {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-section p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.footer-section ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 12px;
+  padding-top: 20px;
+  color: #888;
+}
